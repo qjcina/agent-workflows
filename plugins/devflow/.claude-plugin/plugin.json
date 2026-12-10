@@ -1,0 +1,7 @@
+{
+  "name": "devflow",
+  "version": "1.0.0",
+  "description": "Implementation pipeline: comment cleanup and a fresh-context review loop.",
+  "author": { "name": "qjcina" },
+  "license": "MIT"
+}

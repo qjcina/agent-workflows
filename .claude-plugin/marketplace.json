@@ -1,0 +1,14 @@
+{
+  "name": "qjcina",
+  "owner": {
+    "name": "qjcina"
+  },
+  "description": "Reusable Claude Code development workflow plugins.",
+  "plugins": [
+    {
+      "name": "devflow",
+      "source": "./plugins/devflow",
+      "description": "Implementation pipeline: comment cleanup and a fresh-context review loop."
+    }
+  ]
+}
