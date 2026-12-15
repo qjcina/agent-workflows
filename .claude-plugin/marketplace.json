@@ -8,7 +8,7 @@
     {
       "name": "devflow",
       "source": "./plugins/devflow",
-      "description": "Implementation pipeline: comment cleanup, a fresh-context review loop and decision records."
+      "description": "Implementation pipeline: comment cleanup, a fresh-context review loop, decision records and feature records."
     }
   ]
 }
