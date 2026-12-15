@@ -12,6 +12,7 @@ Implementation pipeline for AI-assisted changes.
 |---|---|
 | `/devflow:comment-cleanup` | Classifies comments added in the current change (excuse / explanation / docs): fixes minor excuses, raises the rest, removes needless explanations, aligns docs with the repo's style. |
 | `/devflow:review-loop` | Fresh-context reviewer subagent reviews the diff against the requirement; findings are fixed or rebutted over up to 3 rounds. |
+| `/devflow:decision-record` | Writes a decision record, checks it against existing ones and keeps links and the index consistent. Also accepts, rejects or retires records and checks the whole set. A repo's own rules and template override the bundled defaults. |
 | `devflow:reviewer` agent | Read-only reviewer subagent (Read/Glob/Grep only) used by review-loop. |
 | Hooks | Track code files where Claude wrote comment lines; on Stop, nudge Claude once to run comment-cleanup. |
 
