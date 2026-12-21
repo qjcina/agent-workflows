@@ -1,6 +1,6 @@
 ---
 name: feature-record
-description: Create, update or check the doc for a single feature or subsystem - what it does, how it works at a high level, its key files and limits, with links to the decision records behind it. Updates the doc that already covers the feature instead of adding a second one. Use when the user asks to document a feature, write or update a feature record or feature doc, check whether such a doc still matches the code, or handle the doc of a renamed or removed feature. Not for recording why a choice was made (use devflow:decision-record), nor for a question about how something works that only needs an answer in chat. Don't create records unprompted; at most suggest one.
+description: Create, update or check the doc for a single feature or subsystem - what it does, how it works at a high level, its key files and limits, with links to the decision records behind it. Updates the doc that already covers the feature instead of adding a second one. Use when the user asks to document a feature, write or update a feature record or feature doc, check whether such a doc still matches the code, or handle the doc of a renamed or removed feature. Not for recording why a choice was made (use devflow:decision-record), nor for a question about how something works that only needs an answer in chat. Also use it when the repo's instructions require a record for the change, such as a new feature; otherwise don't create records unprompted, at most suggest one.
 argument-hint: "[feature or subsystem] [check]"
 ---
 

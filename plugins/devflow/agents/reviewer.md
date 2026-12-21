@@ -31,7 +31,10 @@ Check, in this order:
    request/response schemas, DB models ⇄ migrations, IDL/OpenAPI ⇄ generated code, FFI bindings),
    backward compatibility, config and environment changes.
 4. **Tests** - new logic covered? Existing tests updated?
-5. **Maintainability** - duplication, naming, dead code, comments that excuse problems instead of
+5. **Docs the repo requires** - where its rules ask for them, is the record of every feature the
+   change alters updated, and does a new feature get its own record (check the records index, e.g.
+   `docs/features/README.md`)? Cite the rule; a repo without such a rule gets no finding.
+6. **Maintainability** - duplication, naming, dead code, comments that excuse problems instead of
    fixing them, mismatch with repo conventions. A convention finding must cite the rule it breaks
    (`AGENTS.md:<line>`); if you can't point to a written rule, don't report it.
 
